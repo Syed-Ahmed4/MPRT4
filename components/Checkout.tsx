@@ -110,7 +110,7 @@ const Checkout: React.FC<InquiryFormProps> = ({ projects, onBack }) => {
           {/* Left Column: Form */}
           <div>
             <h1 className="text-3xl font-serif text-[#2C2A26] dark:text-[#E8E4DA] mb-4">Get in Touch</h1>
-            <p className="text-sm text-[#5D5A53] dark:text-[#9C968E] mb-12">I am currently open to internships and collaborative projects in Scientific Computing and Software Engineering.</p>
+            <p className="text-sm text-[#5D5A53] dark:text-[#9C968E] mb-12">I am currently open to 2026 internships and engineering collaborations across Agentic AI, Full-Stack Systems, and Scientific Computing.</p>
             
             {status === 'success' ? (
               <div className="bg-[#EBE7DE] dark:bg-[#1A1916] p-8 border border-[#D6D1C7] dark:border-[#2E2C28] text-center space-y-4">
@@ -237,7 +237,7 @@ const Checkout: React.FC<InquiryFormProps> = ({ projects, onBack }) => {
                 {projects.map((item, idx) => (
                     <div key={idx} className="flex gap-4">
                         <div className="w-16 h-16 bg-[#EBE7DE] dark:bg-[#1A1916] relative overflow-hidden flex-shrink-0">
-                            <img src={item.imageUrl} alt={item.name} loading="lazy" className="w-full h-full object-cover" />
+                            <img src={item.imageUrl} alt={item.name} loading="lazy" referrerPolicy="no-referrer" className="w-full h-full object-cover" />
                         </div>
                         <div className="flex-1">
                             <h3 className="font-serif text-[#2C2A26] dark:text-[#E8E4DA] text-base">{item.name}</h3>

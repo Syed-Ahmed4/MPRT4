@@ -61,7 +61,7 @@ const CartDrawer: React.FC<ShortlistDrawerProps> = ({ isOpen, onClose, projects,
             projects.map((item, idx) => (
               <div key={`${item.id}-${idx}`} className="flex gap-4 animate-fade-in-up">
                 <div className="w-20 h-20 bg-[#EBE7DE] dark:bg-[#1E1D1A] flex-shrink-0 overflow-hidden border border-transparent dark:border-[#2E2C28]">
-                  <img src={item.imageUrl} alt={item.name} loading="lazy" className="w-full h-full object-cover" />
+                  <img src={item.imageUrl} alt={item.name} loading="lazy" referrerPolicy="no-referrer" className="w-full h-full object-cover" />
                 </div>
                 <div className="flex-1 flex flex-col justify-between py-1">
                   <div>

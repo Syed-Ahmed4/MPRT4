@@ -57,8 +57,7 @@ const Assistant: React.FC = () => {
           {/* Header */}
           <div className="bg-[#EBE7DE] dark:bg-[#22201D] p-5 border-b border-[#D6D1C7] dark:border-[#2E2C28] flex justify-between items-center">
             <div className="flex items-center gap-3">
-                <div className="w-2 h-2 bg-[#2C2A26] dark:bg-[#E8E4DA] rounded-full animate-pulse"></div>
-                <span className="font-serif italic text-[#2C2A26] dark:text-[#E8E4DA] text-lg">Portfolio AI</span>
+                <span className="font-serif italic text-[#2C2A26] dark:text-[#E8E4DA] text-lg">Portfolio Assistant</span>
             </div>
             <button onClick={() => setIsOpen(false)} className="text-[#A8A29E] hover:text-[#2C2A26] dark:hover:text-[#E8E4DA] transition-colors">
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1} stroke="currentColor" className="w-6 h-6">

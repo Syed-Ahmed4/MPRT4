@@ -5,6 +5,19 @@
 
 import React from 'react';
 
+export type ProjectCategory =
+  | 'Agentic AI'
+  | 'AI Systems'
+  | 'Financial Tech'
+  | 'Scientific Computing'
+  | 'Systems & Algorithms';
+
+export interface ProjectCaseStudy {
+  problem: string;
+  architecture: string;
+  outcomes: string[];
+}
+
 export interface Project {
   id: string;
   name: string;
@@ -12,11 +25,15 @@ export interface Project {
   description: string;
   longDescription?: string;
   year: number;
-  category: 'Scientific Computing' | 'Algorithms' | 'Engineering' | 'Tools';
+  category: ProjectCategory;
   imageUrl: string;
   gallery?: string[];
   technologies: string[];
-  repoUrl?: string; // Optional real link
+  repoUrl?: string;
+  liveUrl?: string;
+  featured?: boolean;
+  statusLabel?: string;
+  caseStudy: ProjectCaseStudy;
 }
 
 export interface JournalArticle {
@@ -25,7 +42,7 @@ export interface JournalArticle {
   date: string;
   excerpt: string;
   image: string;
-  content: React.ReactNode; 
+  content: React.ReactNode;
 }
 
 export interface ChatMessage {
@@ -34,7 +51,7 @@ export interface ChatMessage {
   timestamp: number;
 }
 
-export type ViewState = 
+export type ViewState =
   | { type: 'home'; scrollTarget?: string }
   | { type: 'project'; project: Project }
   | { type: 'journal'; article: JournalArticle }

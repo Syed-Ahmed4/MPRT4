@@ -27,9 +27,9 @@ const Contact: React.FC = () => {
 
   const predefinedSubjects = [
     '2026 Internship',
-    'On-Device AI / SevaLens',
-    'Scientific Computing',
-    'General Inquiry'
+    'Agentic AI / NUVORA',
+    'Compliance AI / KagazSetu',
+    'On-Device AI / SevaLens'
   ];
 
   const handleCopyEmail = () => {

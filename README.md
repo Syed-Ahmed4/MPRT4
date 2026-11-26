@@ -1,26 +1,26 @@
-# Syed Ahmed — AI Systems, Scientific Computing & Software Engineering Portfolio
+# Syed Ahmed — Agentic AI, Full-Stack Systems & Scientific Computing Portfolio
 
 [![Live Site](https://img.shields.io/badge/Live%20Site-syed--ahmed.vercel.app-2C2A26?style=for-the-badge&logo=vercel&logoColor=white)](https://syed-ahmed.vercel.app)
+[![NUVORA Live](https://img.shields.io/badge/NUVORA-Launch%20Live%20App-433E38?style=for-the-badge)](https://nuvora-agentic-travel-intelligence-orchestration.ai.studio/)
 [![React](https://img.shields.io/badge/React%2019-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 [![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75C4?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev/)
 
-A clean, editorial-grade technical portfolio showcasing on-device AI systems (**SevaLens** on Snapdragon® NPU), corporate credit appraisal (**Intelli.Credit**), numerical approximation suites, and low-level C memory implementations. Built with modern web technologies, responsive warm minimalist aesthetics, an interactive AI assistant, and direct Web3Forms contact integration.
+An editorial technical portfolio showcasing flagship AI applications (**NUVORA** live on Google AI Studio and **KagazSetu AI**), privacy-first on-device OCR (**SevaLens** targeting Snapdragon® Hexagon NPU), corporate credit appraisal (**Intelli.Credit**), numerical approximation suites, and low-level C systems programming. Built with React 19, TypeScript, bespoke studio visuals, structured engineering case studies, an interactive AI assistant, and direct Web3Forms inquiry delivery.
 
 ---
 
 ## 🌟 Key Features
 
-- **Authentic Engineering Showcase**: Detailed case studies for **SevaLens** (offline multilingual OCR & ID masking targeting Snapdragon NPU architectures via QNN), **Intelli.Credit** (corporate credit appraisal & DSCR calculation), numerical methods (Newton-Raphson, Euler, Simpson), beam deflection mechanics, and low-level memory/DSA implementations in C.
-- **Dynamic Category Filtering**: Seamlessly filter projects across *AI Systems*, *Financial Tech*, *Scientific Computing*, *Engineering*, and *Systems & Algorithms*.
-- **Interactive Project Shortlist**: Visitors and recruiters can bookmark projects to discuss, calculate custom technical scopes, and forward them directly in inquiries.
-- **Direct Contact & Inquiry Form**: Powered by [Web3Forms](https://web3forms.com/) for instant email delivery directly to the owner's inbox, with anti-spam honeypot verification, real-time loading states, one-click email copy, and direct telephone/social links.
-- **AI Portfolio Assistant**: Integrated conversational assistant powered by Google's `@google/genai` (Gemini 3.8 Flash) trained to answer visitor queries about Syed's coursework, technologies, projects, and 2026 internship availability.
-- **Dark & Light Mode Theme Toggle**: Instant, seamless switching between an artisanal warm minimalist cream palette (`#F5F2EB`) and an obsidian warm-charcoal dark theme (`#141311`), with automatic OS preference detection, persistent localStorage caching, and zero flicker on page load.
-- **Warm Editorial Aesthetic**: Crafted with bespoke typography (`Playfair Display` + `Inter`), custom neutral palette, and smooth scrolling navigation.
-- **Production-Ready Routing**: Configured with `vercel.json` rewrites and OpenGraph/JSON-LD schemas for search engines and social cards.
+- **Asymmetric Flagship Spotlight**: Highlights live and flagship AI builds—[**NUVORA**](https://nuvora-agentic-travel-intelligence-orchestration.ai.studio/) (agentic travel intelligence with deterministic budgeting, human-approved bookings, disruption recovery, and a B2B agent desk) and [**KagazSetu AI**](https://github.com/Syed-Ahmed4/Kagazsetu) (vernacular Indian MSME & CSC compliance co-pilot with zero-raw-PII Firestore security)—above a curated 2-column showcase of **SevaLens**, **Intelli.Credit**, **Numerical Methods Suite**, and **Systems Programming in C**.
+- **Structured Engineering Case Studies**: Every project opens into a 4-part monograph covering *Problem Context*, *System Architecture & Engineering Approach*, *Key Capabilities & Outcomes*, and *Technology Stack*, alongside direct **Launch Live App** and **Source Code** links.
+- **Recruiter Proof Strip & Editorial Polish**: Full-width engineering proof metrics beneath the hero, custom bundled editorial photography across every card and article, and disciplined typography free of decorative pill clutter.
+- **Dynamic Category Filtering**: Filter work across *Agentic AI*, *AI Systems*, *Financial Tech*, *Scientific Computing*, and *Systems & Algorithms*.
+- **Interactive Project Shortlist & Direct Contact**: Bookmark specific projects to carry them into the [Web3Forms](https://web3forms.com/) inquiry flow, complete with honeypot protection, one-click email copy, and verified social/live links.
+- **AI Portfolio Assistant**: Conversational assistant powered by `@google/genai` grounded in Syed's live apps, architecture notes, coursework, and 2026 internship availability.
+- **Light & Dark Mode**: Instant switching between warm cream (`#F5F2EB`) and obsidian charcoal (`#141311`) with OS preference detection and zero flash on load.
 
 ---
 
@@ -30,9 +30,9 @@ A clean, editorial-grade technical portfolio showcasing on-device AI systems (**
 |---|---|---|
 | **Frontend Framework** | [React 19](https://react.dev/) | Component architecture, state transitions, hooks |
 | **Language** | [TypeScript](https://www.typescriptlang.org/) | Strict type checking, interfaces, safe props |
-| **Styling** | [Tailwind CSS](https://tailwindcss.com/) | Responsive layout, custom typography, animations |
-| **Bundler & Tooling** | [Vite 6](https://vitejs.dev/) | Lightning-fast HMR and optimized production bundling |
-| **AI Integration** | [@google/genai](https://www.npmjs.com/package/@google/genai) | Gemini 2.5 Flash conversational assistant |
+| **Styling** | [Tailwind CSS](https://tailwindcss.com/) | Responsive layout, custom typography, dark mode |
+| **Bundler & Tooling** | [Vite 6](https://vitejs.dev/) | Fast dev server and bundled local media assets |
+| **AI Integration** | [@google/genai](https://www.npmjs.com/package/@google/genai) | Gemini-powered portfolio assistant |
 | **Form Handling** | [Web3Forms API](https://web3forms.com/) | Serverless contact and project inquiry email delivery |
 | **Deployment** | [Vercel](https://vercel.com/) | Global edge hosting with single-page application routing |
 
@@ -47,18 +47,19 @@ A clean, editorial-grade technical portfolio showcasing on-device AI systems (**
 │   ├── CartDrawer.tsx       # Project shortlist drawer & inquiry initiation
 │   ├── Checkout.tsx         # Detailed inquiry form with shortlisted projects
 │   ├── Contact.tsx          # Web3Forms-integrated contact section & direct channels
-│   ├── Footer.tsx           # Site footer with quick links, status & copyright
-│   ├── Hero.tsx             # Editorial hero banner with smooth scroll actions
-│   ├── Journal.tsx          # Technical articles & blog showcase
+│   ├── Footer.tsx           # Site footer with quick links & live app shortcuts
+│   ├── Hero.tsx             # Editorial hero banner & recruiter proof strip
+│   ├── Journal.tsx          # Technical articles & notes showcase
 │   ├── JournalDetail.tsx    # Full-bleed article reading view
-│   ├── Navbar.tsx           # Fixed glassmorphism navbar with shortlist counter
-│   ├── ProductCard.tsx      # Project card with image fallbacks & case study preview
-│   ├── ProductDetail.tsx    # In-depth project overview, tech stack & source links
-│   └── ProductGrid.tsx      # Dynamic project list with category filter pills
+│   ├── Navbar.tsx           # Fixed navbar with theme toggle & shortlist counter
+│   ├── ProductCard.tsx      # Flagship & standard editorial project cards
+│   ├── ProductDetail.tsx    # Structured Problem / Architecture / Outcomes monograph
+│   └── ProductGrid.tsx      # Asymmetric flagship spotlight & category-filtered grid
 ├── services/
-│   └── geminiService.ts     # Google Gemini API client & prompt context
-├── constants.ts             # Project catalog, journal data, URLs & contact configs
-├── types.ts                 # TypeScript types (Project, JournalArticle, ViewState, etc.)
+│   └── geminiService.ts     # Google Gemini API client & structured prompt context
+├── src/assets/images/       # Bespoke bundled editorial visuals for hero & projects
+├── constants.ts             # Project catalog, metrics, journal data & verified URLs
+├── types.ts                 # TypeScript types (Project, ProjectCaseStudy, ViewState)
 ├── index.html               # Entry HTML with SEO, OpenGraph & JSON-LD schema
 ├── index.tsx                # Application mounting entry point
 ├── App.tsx                  # Root component, view management & smooth scrolling

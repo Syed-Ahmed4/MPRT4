@@ -3,11 +3,12 @@
  * SPDX-License-Identifier: Apache-2.0
 */
 
-
-import React from 'react';
-import { LINKEDIN_URL } from '../constants';
+import React, { useState } from 'react';
+import { HERO_IMAGE_URL, LINKEDIN_URL, RECRUITER_METRICS } from '../constants';
 
 const Hero: React.FC = () => {
+  const [imgFailed, setImgFailed] = useState(false);
+
   const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, targetId: string) => {
     e.preventDefault();
     const element = document.getElementById(targetId);
@@ -18,83 +19,124 @@ const Hero: React.FC = () => {
 
       window.scrollTo({
         top: offsetPosition,
-        behavior: "smooth"
+        behavior: 'smooth',
       });
-      
+
       try {
         window.history.pushState(null, '', `#${targetId}`);
-      } catch (err) {
-        // Ignore SecurityError
+      } catch {
+        // Ignore SecurityError inside sandboxed iframes
       }
     }
   };
 
   return (
-    <section className="relative w-full h-[90vh] min-h-[600px] overflow-hidden bg-[#D6D1C7]">
-      
-      {/* Background - Technical/Abstract */}
-      <div className="absolute inset-0 w-full h-full">
-        <img 
-            src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=2000&fm=webp" 
-            alt="Abstract Network" 
-            className="w-full h-full object-cover grayscale contrast-[1.1] brightness-[0.4]"
-            loading="eager"
-        />
-        <div className="absolute inset-0 bg-[#2C2A26]/60 mix-blend-multiply"></div>
-      </div>
+    <div className="w-full">
+      <section className="relative w-full min-h-[78vh] lg:min-h-[82vh] flex items-center overflow-hidden bg-[#181715]">
+        {/* Architectural Studio Backdrop */}
+        <div className="absolute inset-0 w-full h-full">
+          {!imgFailed ? (
+            <img
+              src={HERO_IMAGE_URL}
+              alt="Architectural obsidian basalt stone studio backdrop"
+              referrerPolicy="no-referrer"
+              onError={() => setImgFailed(true)}
+              className="w-full h-full object-cover brightness-[0.58] contrast-[1.08]"
+              loading="eager"
+            />
+          ) : (
+            <div className="w-full h-full bg-gradient-to-br from-[#23211E] via-[#171614] to-[#100F0D]" />
+          )}
+          <div className="absolute inset-0 bg-gradient-to-t from-[#141311]/90 via-[#141311]/45 to-[#141311]/55" />
+        </div>
 
-      {/* Content */}
-      <div className="relative z-10 h-full flex flex-col justify-center items-start px-6 md:px-24 max-w-[1800px] mx-auto pt-12 md:pt-0">
-        <div className="animate-fade-in-up w-full max-w-4xl">
-          
-          <h1 className="text-5xl sm:text-6xl md:text-8xl lg:text-9xl font-serif font-normal text-[#F5F2EB] tracking-tight mb-4 md:mb-6 drop-shadow-lg leading-none break-words">
-            <a 
-              href={LINKEDIN_URL}
-              target="_blank"
-              rel="noreferrer"
-              className="hover:opacity-80 transition-opacity cursor-pointer hover:underline decoration-1 underline-offset-8 decoration-[#A8A29E]"
-              title="Connect on LinkedIn"
-            >
-              Syed Ahmed
-            </a>
-          </h1>
-          
-          <div className="flex flex-col md:flex-row md:items-center gap-2 md:gap-4 mb-6 md:mb-8 text-[#A8A29E] uppercase tracking-[0.15em] text-xs md:text-sm font-medium">
-             <span>Computer Science Engineer</span>
-             <span className="hidden md:block w-1.5 h-1.5 bg-[#A8A29E] rounded-full"></span>
-             <span>AI Systems & Scientific Computing</span>
-          </div>
+        {/* Editorial Content */}
+        <div className="relative z-10 w-full max-w-[1440px] mx-auto px-6 md:px-16 pt-28 pb-20 md:pt-32 md:pb-24">
+          <div className="animate-fade-in-up max-w-4xl">
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-1 mb-6 text-xs md:text-sm font-medium tracking-[0.14em] text-[#C8C2B8]">
+              <span>Computer Science Engineer</span>
+              <span aria-hidden="true">·</span>
+              <span>Agentic & On-Device AI</span>
+              <span aria-hidden="true">·</span>
+              <span>Scientific Computing</span>
+            </div>
 
-          <p className="text-lg md:text-2xl text-[#D6D1C7] font-light leading-snug mb-10 border-l-2 border-[#A8A29E] pl-6 md:pl-8 max-w-2xl">
-            Building on-device ML workflows, computational solvers, and low-level systems. Seeking Software, AI & Research Internships for 2026.
-          </p>
-          
-          <div className="flex flex-col sm:flex-row gap-4 sm:gap-6">
-            <a 
-                href="#products" 
+            <h1 className="text-5xl sm:text-6xl md:text-8xl font-serif font-normal text-[#F5F2EB] tracking-tight mb-6 md:mb-8 leading-[1.02] [text-wrap:balance]">
+              <a
+                href={LINKEDIN_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:opacity-85 transition-opacity duration-200 underline-offset-8 hover:underline decoration-1 decoration-[#A8A29E]"
+                title="Connect with Syed Ahmed on LinkedIn"
+              >
+                Syed Ahmed
+              </a>
+            </h1>
+
+            <p className="text-lg md:text-2xl text-[#DDD7CE] font-light leading-relaxed mb-10 max-w-2xl [text-wrap:balance]">
+              Engineering human-in-the-loop AI platforms, privacy-first edge OCR systems, and first-principles numerical software. Seeking Software, AI & Research Internships for 2026.
+            </p>
+
+            <div className="flex flex-wrap items-center gap-4 sm:gap-5">
+              <a
+                href="#products"
                 onClick={(e) => handleNavClick(e, 'products')}
-                className="group relative px-8 py-4 bg-[#F5F2EB] text-[#2C2A26] text-xs md:text-sm font-bold uppercase tracking-widest hover:bg-white transition-all duration-300 shadow-lg text-center"
-            >
-                View Projects
-            </a>
-            <a 
+                className="px-7 py-3.5 bg-[#F5F2EB] text-[#1C1A17] text-xs md:text-sm font-semibold tracking-wider uppercase hover:bg-white transition-colors duration-200 whitespace-nowrap shrink-0"
+              >
+                Explore Projects
+              </a>
+              <a
+                href="https://nuvora-agentic-travel-intelligence-orchestration.ai.studio/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-7 py-3.5 border border-[#F5F2EB]/40 text-[#F5F2EB] text-xs md:text-sm font-semibold tracking-wider uppercase hover:bg-[#F5F2EB]/10 transition-colors duration-200 whitespace-nowrap shrink-0"
+              >
+                <span>Launch NUVORA Live</span>
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.75} stroke="currentColor" className="w-4 h-4">
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                </svg>
+              </a>
+              <a
                 href="#about"
                 onClick={(e) => handleNavClick(e, 'about')}
-                className="group relative px-8 py-4 border border-[#F5F2EB]/30 text-[#F5F2EB] text-xs md:text-sm font-bold uppercase tracking-widest hover:bg-[#F5F2EB]/10 transition-all duration-300 text-center"
-            >
-                About Me
-            </a>
+                className="px-4 py-3.5 text-xs md:text-sm font-medium tracking-wider uppercase text-[#C8C2B8] hover:text-[#F5F2EB] underline underline-offset-4 decoration-[#C8C2B8]/40 hover:decoration-[#F5F2EB] transition-colors duration-200 whitespace-nowrap shrink-0"
+              >
+                About & Credentials
+              </a>
+            </div>
           </div>
         </div>
-      </div>
+      </section>
 
-      {/* Scroll Indicator */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce text-white/30 hidden md:block">
-        <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1} d="M19 14l-7 7m0 0l-7-7m7 7V3" />
-        </svg>
-      </div>
-    </section>
+      {/* Full-Width Recruiter Proof Strip */}
+      <section
+        aria-label="Key Engineering Highlights"
+        className="w-full bg-[#EBE7DE] dark:bg-[#191815] border-b border-[#D6D1C7] dark:border-[#2E2C28] transition-colors duration-300"
+      >
+        <div className="max-w-[1440px] mx-auto px-6 md:px-16">
+          <div className="grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 lg:divide-x divide-[#D6D1C7] dark:divide-[#2E2C28]">
+            {RECRUITER_METRICS.map((metric, idx) => (
+              <div
+                key={metric.label}
+                className={`py-7 md:py-8 ${
+                  idx % 2 === 1 ? 'pl-6 lg:pl-8' : 'pr-6 lg:pr-8'
+                } ${idx > 0 ? 'lg:pl-8' : 'lg:pl-0'}`}
+              >
+                <p className="font-mono tabular-nums text-2xl md:text-3xl font-medium text-[#2C2A26] dark:text-[#EDE8DF] tracking-tight mb-1.5">
+                  {metric.value}
+                </p>
+                <p className="text-sm font-medium text-[#2C2A26] dark:text-[#E8E4DA]">
+                  {metric.label}
+                </p>
+                <p className="text-xs text-[#5D5A53] dark:text-[#9C968E] mt-1">
+                  {metric.detail}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    </div>
   );
 };
 

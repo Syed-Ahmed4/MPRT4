@@ -3,142 +3,209 @@
  * SPDX-License-Identifier: Apache-2.0
 */
 
-
 import React from 'react';
-import { LINKEDIN_URL } from '../constants';
+import {
+  CONTACT_EMAIL,
+  GITHUB_PLACEHOLDER_URL,
+  LINKEDIN_URL,
+  PHONE_NUMBER,
+} from '../constants';
 
 const About: React.FC = () => {
   return (
-    <section id="about" className="bg-[#EBE7DE] dark:bg-[#181715] transition-colors duration-400">
-      
+    <section
+      id="about"
+      className="bg-[#EBE7DE] dark:bg-[#181715] transition-colors duration-300 border-t border-[#D6D1C7] dark:border-[#2E2C28]"
+    >
       {/* Introduction / Story */}
-      <div className="py-16 md:py-24 px-6 md:px-12 max-w-[1800px] mx-auto flex flex-col md:flex-row items-start gap-12 md:gap-32">
-        <div className="md:w-1/3">
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-serif text-[#2C2A26] dark:text-[#E8E4DA] leading-tight">
-            Engineering solutions through <br/> <span className="italic text-[#5D5A53] dark:text-[#A8A29E]">edge AI & computation.</span>
+      <div className="py-20 md:py-28 px-6 md:px-16 max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+        <div className="lg:col-span-5">
+          <p className="text-xs font-medium uppercase tracking-[0.18em] text-[#5D5A53] dark:text-[#9C968E] mb-4">
+            About & Philosophy
+          </p>
+          <h2 className="text-4xl md:text-5xl font-serif font-normal text-[#2C2A26] dark:text-[#E8E4DA] leading-tight [text-wrap:balance]">
+            Engineering software where{' '}
+            <span className="italic text-[#5D5A53] dark:text-[#A8A29E]">
+              AI meets deterministic rigor.
+            </span>
           </h2>
         </div>
-        <div className="md:w-2/3 max-w-2xl">
-          <p className="text-lg md:text-xl text-[#5D5A53] dark:text-[#B5B0A4] font-light leading-relaxed mb-6">
-            I am a second-year Computer Science Engineering student at Deccan College of Engineering & Technology in Hyderabad, building at the intersection of on-device AI systems, scientific computing, and low-level software.
+
+        <div className="lg:col-span-7 max-w-2xl">
+          <p className="text-lg md:text-xl text-[#2C2A26] dark:text-[#DED9CE] font-light leading-relaxed mb-6">
+            I am a second-year Computer Science Engineering student at Deccan College of Engineering & Technology in Hyderabad, building across full-stack agentic AI systems, privacy-first edge ML, and scientific computing.
           </p>
-          <p className="text-lg md:text-xl text-[#5D5A53] dark:text-[#B5B0A4] font-light leading-relaxed mb-10">
-            My work focuses on practical, edge-native engineering—such as SevaLens, an offline multilingual document reader built for Snapdragon PCs that performs on-device OCR and ID redaction without sending citizen data to the cloud. From exploring NPU acceleration and memory management in C to simulating heat transfer and numerical convergence in Python, I am driven by understanding systems from first principles. I am actively seeking software engineering, AI systems, and research internships for 2026.
+          <p className="text-base md:text-lg text-[#5D5A53] dark:text-[#ABA59B] font-light leading-relaxed mb-10">
+            Whether designing human-approved travel workflows in NUVORA, hardening zero-raw-PII Firestore rules for vernacular compliance in KagazSetu AI, running offline OCR in SevaLens, or managing raw pointers in C, I care about understanding how systems behave underneath the abstraction. I am actively seeking Software Engineering, AI Systems, and Research internships for 2026.
           </p>
-          
-          {/* Focus Areas */}
-          <div className="mb-12 bg-[#D6D1C7]/20 dark:bg-[#22201D] p-6 border-l-2 border-[#A8A29E] dark:border-[#5A554D]">
-            <h4 className="text-xs font-bold uppercase tracking-widest text-[#2C2A26] dark:text-[#E8E4DA] mb-4">Focus Areas</h4>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-y-3 gap-x-8">
-                <div className="flex items-center gap-3 text-[#5D5A53] dark:text-[#D5CFC4] text-sm font-medium">
-                    <span className="w-1.5 h-1.5 bg-[#2C2A26] dark:bg-[#E8E4DA] rounded-full"></span>
-                    <span>On-Device AI & NPU Acceleration</span>
-                </div>
-                <div className="flex items-center gap-3 text-[#5D5A53] dark:text-[#D5CFC4] text-sm font-medium">
-                    <span className="w-1.5 h-1.5 bg-[#2C2A26] dark:bg-[#E8E4DA] rounded-full"></span>
-                    <span>Scientific Computing & Simulation</span>
-                </div>
-                <div className="flex items-center gap-3 text-[#5D5A53] dark:text-[#D5CFC4] text-sm font-medium">
-                    <span className="w-1.5 h-1.5 bg-[#2C2A26] dark:bg-[#E8E4DA] rounded-full"></span>
-                    <span>Systems-Level Programming (C)</span>
-                </div>
-                <div className="flex items-center gap-3 text-[#5D5A53] dark:text-[#D5CFC4] text-sm font-medium">
-                    <span className="w-1.5 h-1.5 bg-[#2C2A26] dark:bg-[#E8E4DA] rounded-full"></span>
-                    <span>Data Structures & Algorithmic Optimization</span>
-                </div>
+
+          {/* Focus Areas - Clean Hairline Grid (No Thick Left Borders or Dots) */}
+          <div className="mb-12 py-6 border-y border-[#D6D1C7] dark:border-[#2E2C28]">
+            <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-[#2C2A26] dark:text-[#E8E4DA] mb-5">
+              Primary Focus Areas
+            </h3>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-y-3 gap-x-8 text-sm text-[#5D5A53] dark:text-[#D5CFC4]">
+              <p>01. Agentic & Human-in-the-Loop AI</p>
+              <p>02. On-Device ML & Privacy Systems</p>
+              <p>03. Scientific Computing & Numerical Methods</p>
+              <p>04. Systems Programming & Core DSA (C)</p>
             </div>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 border-t border-[#D6D1C7] dark:border-[#2E2C28] pt-8">
-             <div>
-                <h4 className="text-xs font-bold uppercase tracking-widest text-[#2C2A26] dark:text-[#E8E4DA] mb-4">Education</h4>
-                <p className="text-[#2C2A26] dark:text-[#E8E4DA] font-medium text-lg font-serif mb-1">B.E. in Computer Science & Eng.</p>
-                <p className="text-[#A8A29E] dark:text-[#8C867C] text-sm mb-2">Deccan College of Eng. & Tech, Hyderabad</p>
-                <p className="text-[#5D5A53] dark:text-[#B5B0A4] font-mono text-xs bg-[#D6D1C7]/40 dark:bg-[#2A2824] inline-block px-2 py-1 rounded">CGPA: 7.95 / 10</p>
-             </div>
-             <div>
-                <h4 className="text-xs font-bold uppercase tracking-widest text-[#2C2A26] dark:text-[#E8E4DA] mb-4">Contact & Links</h4>
-                <ul className="space-y-2 text-sm text-[#5D5A53] dark:text-[#B5B0A4]">
-                    <li className="flex gap-3 items-center">
-                        <span className="w-16 font-bold text-[#A8A29E] dark:text-[#8C867C] text-xs uppercase tracking-wider">Email</span>
-                        <a href="mailto:syedahmedsda@gmail.com" className="hover:text-[#2C2A26] dark:hover:text-[#E8E4DA] transition-colors border-b border-transparent hover:border-[#2C2A26] dark:hover:border-[#E8E4DA]">syedahmedsda@gmail.com</a>
-                    </li>
-                    <li className="flex gap-3 items-center">
-                        <span className="w-16 font-bold text-[#A8A29E] dark:text-[#8C867C] text-xs uppercase tracking-wider">Phone</span>
-                        <span>+91 9705363962</span>
-                    </li>
-                    <li className="flex gap-3 items-center">
-                        <span className="w-16 font-bold text-[#A8A29E] dark:text-[#8C867C] text-xs uppercase tracking-wider">GitHub</span>
-                        <a href="https://github.com/Syed-Ahmed4" target="_blank" rel="noreferrer" className="hover:text-[#2C2A26] dark:hover:text-[#E8E4DA] transition-colors border-b border-transparent hover:border-[#2C2A26] dark:hover:border-[#E8E4DA]">github.com/Syed-Ahmed4</a>
-                    </li>
-                    <li className="flex gap-3 items-center">
-                        <span className="w-16 font-bold text-[#A8A29E] dark:text-[#8C867C] text-xs uppercase tracking-wider">LinkedIn</span>
-                        <a href={LINKEDIN_URL} target="_blank" rel="noreferrer" className="hover:text-[#2C2A26] dark:hover:text-[#E8E4DA] transition-colors border-b border-transparent hover:border-[#2C2A26] dark:hover:border-[#E8E4DA]">linkedin.com/in/syed-ahmed4</a>
-                    </li>
-                </ul>
-             </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
+            <div>
+              <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-[#2C2A26] dark:text-[#E8E4DA] mb-4">
+                Education
+              </h3>
+              <p className="text-[#2C2A26] dark:text-[#E8E4DA] font-medium text-lg font-serif mb-1">
+                B.E. in Computer Science & Eng.
+              </p>
+              <p className="text-[#5D5A53] dark:text-[#9C968E] text-sm mb-2">
+                Deccan College of Eng. & Tech, Hyderabad
+              </p>
+              <p className="text-[#2C2A26] dark:text-[#DED9CE] font-mono tabular-nums text-xs">
+                CGPA: 7.95 / 10
+              </p>
+            </div>
+
+            <div>
+              <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-[#2C2A26] dark:text-[#E8E4DA] mb-4">
+                Direct Links
+              </h3>
+              <ul className="space-y-2.5 text-sm text-[#5D5A53] dark:text-[#B5B0A4]">
+                <li className="flex gap-3 items-baseline">
+                  <span className="w-16 font-semibold text-[#7A746C] dark:text-[#8C867C] text-xs uppercase tracking-wider shrink-0">
+                    Email
+                  </span>
+                  <a
+                    href={`mailto:${CONTACT_EMAIL}`}
+                    className="hover:text-[#2C2A26] dark:hover:text-[#E8E4DA] transition-colors underline-offset-4 hover:underline"
+                  >
+                    {CONTACT_EMAIL}
+                  </a>
+                </li>
+                <li className="flex gap-3 items-baseline">
+                  <span className="w-16 font-semibold text-[#7A746C] dark:text-[#8C867C] text-xs uppercase tracking-wider shrink-0">
+                    Phone
+                  </span>
+                  <span className="font-mono tabular-nums">{PHONE_NUMBER}</span>
+                </li>
+                <li className="flex gap-3 items-baseline">
+                  <span className="w-16 font-semibold text-[#7A746C] dark:text-[#8C867C] text-xs uppercase tracking-wider shrink-0">
+                    GitHub
+                  </span>
+                  <a
+                    href={GITHUB_PLACEHOLDER_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-[#2C2A26] dark:hover:text-[#E8E4DA] transition-colors underline-offset-4 hover:underline"
+                  >
+                    github.com/Syed-Ahmed4
+                  </a>
+                </li>
+                <li className="flex gap-3 items-baseline">
+                  <span className="w-16 font-semibold text-[#7A746C] dark:text-[#8C867C] text-xs uppercase tracking-wider shrink-0">
+                    LinkedIn
+                  </span>
+                  <a
+                    href={LINKEDIN_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-[#2C2A26] dark:hover:text-[#E8E4DA] transition-colors underline-offset-4 hover:underline"
+                  >
+                    linkedin.com/in/syed-ahmed4
+                  </a>
+                </li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>
 
-      {/* Skills Blocks */}
-      <div className="grid grid-cols-1 lg:grid-cols-2 min-h-[60vh]">
-        <div className="order-2 lg:order-1 relative h-auto min-h-[400px] lg:h-auto overflow-hidden group bg-[#2C2A26] dark:bg-[#100F0E] p-8 md:p-12 lg:p-24 text-[#F5F2EB] dark:text-[#E8E4DA]">
-           <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#A8A29E] dark:text-[#8C867C] mb-6 block">Technical Arsenal</span>
-           <h3 className="text-3xl md:text-4xl font-serif mb-8 text-[#F5F2EB] dark:text-[#E8E4DA] leading-tight">
-             Core Technologies
-           </h3>
-           <ul className="space-y-4 font-light text-[#A8A29E] dark:text-[#9E988F]">
-             <li className="flex items-center gap-4">
-                <span className="w-24 text-white font-medium">Python</span>
-                <span className="h-px bg-[#A8A29E]/30 dark:bg-[#A8A29E]/20 flex-1"></span>
-                <span>NumPy, SciPy, Streamlit, EasyOCR</span>
-             </li>
-             <li className="flex items-center gap-4">
-                <span className="w-24 text-white font-medium">C</span>
-                <span className="h-px bg-[#A8A29E]/30 dark:bg-[#A8A29E]/20 flex-1"></span>
-                <span>Pointers, Heap Layout, Custom DSA</span>
-             </li>
-             <li className="flex items-center gap-4">
-                <span className="w-24 text-white font-medium">ONNX / QNN</span>
-                <span className="h-px bg-[#A8A29E]/30 dark:bg-[#A8A29E]/20 flex-1"></span>
-                <span>Snapdragon Hexagon NPU Acceleration</span>
-             </li>
-             <li className="flex items-center gap-4">
-                <span className="w-24 text-white font-medium">MATLAB</span>
-                <span className="h-px bg-[#A8A29E]/30 dark:bg-[#A8A29E]/20 flex-1"></span>
-                <span>Numerical Approximation & PDE Solvers</span>
-             </li>
-             <li className="flex items-center gap-4">
-                <span className="w-24 text-white font-medium">Java</span>
-                <span className="h-px bg-[#A8A29E]/30 dark:bg-[#A8A29E]/20 flex-1"></span>
-                <span>Object-Oriented Architecture & DSA</span>
-             </li>
-           </ul>
+      {/* Technical Arsenal & Engineering Domains */}
+      <div className="grid grid-cols-1 lg:grid-cols-2 border-t border-[#D6D1C7] dark:border-[#2E2C28]">
+        <div className="order-2 lg:order-1 bg-[#2C2A26] dark:bg-[#100F0E] p-8 md:p-14 lg:p-20 text-[#F5F2EB] dark:text-[#E8E4DA]">
+          <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#A8A29E] dark:text-[#8C867C] mb-4 block">
+            Technical Arsenal
+          </span>
+          <h3 className="text-3xl md:text-4xl font-serif font-normal mb-10 text-[#F5F2EB] dark:text-[#E8E4DA] leading-tight">
+            Languages & Stack
+          </h3>
+          <ul className="space-y-5 font-light text-[#C8C2B8] dark:text-[#A8A29E] text-sm md:text-base">
+            <li className="flex items-center gap-4">
+              <span className="w-28 text-white font-medium shrink-0">TypeScript</span>
+              <span className="h-px bg-[#A8A29E]/30 flex-1" />
+              <span className="text-right">React 19, Express, Gemini SDK</span>
+            </li>
+            <li className="flex items-center gap-4">
+              <span className="w-28 text-white font-medium shrink-0">Python</span>
+              <span className="h-px bg-[#A8A29E]/30 flex-1" />
+              <span className="text-right">NumPy, SciPy, Streamlit, EasyOCR</span>
+            </li>
+            <li className="flex items-center gap-4">
+              <span className="w-28 text-white font-medium shrink-0">Firebase</span>
+              <span className="h-px bg-[#A8A29E]/30 flex-1" />
+              <span className="text-right">Firestore Security Rules, Auth</span>
+            </li>
+            <li className="flex items-center gap-4">
+              <span className="w-28 text-white font-medium shrink-0">ONNX / QNN</span>
+              <span className="h-px bg-[#A8A29E]/30 flex-1" />
+              <span className="text-right">Snapdragon Hexagon NPU Target</span>
+            </li>
+            <li className="flex items-center gap-4">
+              <span className="w-28 text-white font-medium shrink-0">C & Java</span>
+              <span className="h-px bg-[#A8A29E]/30 flex-1" />
+              <span className="text-right">Memory Layout, Pointers, DSA</span>
+            </li>
+            <li className="flex items-center gap-4">
+              <span className="w-28 text-white font-medium shrink-0">MATLAB</span>
+              <span className="h-px bg-[#A8A29E]/30 flex-1" />
+              <span className="text-right">Numerical Convergence Analysis</span>
+            </li>
+          </ul>
         </div>
-        <div className="order-1 lg:order-2 flex flex-col justify-center p-8 md:p-12 lg:p-24 bg-[#D6D1C7] dark:bg-[#1C1B18]">
-           <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#5D5A53] dark:text-[#A8A29E] mb-6">Capabilities</span>
-           <h3 className="text-3xl md:text-4xl font-serif mb-8 text-[#2C2A26] dark:text-[#E8E4DA] leading-tight">
-             Engineering Domains
-           </h3>
-           <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
-              <div>
-                <h4 className="font-medium text-[#2C2A26] dark:text-[#E8E4DA] mb-2">On-Device AI & OCR</h4>
-                <p className="text-sm text-[#5D5A53] dark:text-[#ABA59B] leading-relaxed">Local multilingual OCR, privacy redaction, and quantized neural inference on Snapdragon hardware.</p>
-              </div>
-              <div>
-                <h4 className="font-medium text-[#2C2A26] dark:text-[#E8E4DA] mb-2">Scientific Computing</h4>
-                <p className="text-sm text-[#5D5A53] dark:text-[#ABA59B] leading-relaxed">Numerical methods (Newton-Raphson, Euler, Simpson), error convergence rates, and physical simulations.</p>
-              </div>
-              <div>
-                <h4 className="font-medium text-[#2C2A26] dark:text-[#E8E4DA] mb-2">Core CS & Systems</h4>
-                <p className="text-sm text-[#5D5A53] dark:text-[#ABA59B] leading-relaxed">Memory management, pointers, cache locality, data structures, and algorithmic complexity.</p>
-              </div>
-              <div>
-                <h4 className="font-medium text-[#2C2A26] dark:text-[#E8E4DA] mb-2">Financial Modeling</h4>
-                <p className="text-sm text-[#5D5A53] dark:text-[#ABA59B] leading-relaxed">Corporate credit evaluation (Intelli.Credit), balance sheet ratio analysis, and automated underwriting memos.</p>
-              </div>
-           </div>
+
+        <div className="order-1 lg:order-2 flex flex-col justify-center p-8 md:p-14 lg:p-20 bg-[#E2DDD3] dark:bg-[#1C1B18]">
+          <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#5D5A53] dark:text-[#9C968E] mb-4">
+            Capabilities
+          </span>
+          <h3 className="text-3xl md:text-4xl font-serif font-normal mb-10 text-[#2C2A26] dark:text-[#E8E4DA] leading-tight">
+            Engineering Domains
+          </h3>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
+            <div>
+              <h4 className="font-medium text-[#2C2A26] dark:text-[#E8E4DA] mb-2">
+                Agentic AI & Orchestration
+              </h4>
+              <p className="text-sm text-[#5D5A53] dark:text-[#ABA59B] leading-relaxed">
+                Multi-step planning, deterministic budget validation, approval gates, and B2B workflow tooling (NUVORA).
+              </p>
+            </div>
+            <div>
+              <h4 className="font-medium text-[#2C2A26] dark:text-[#E8E4DA] mb-2">
+                Document & Compliance AI
+              </h4>
+              <p className="text-sm text-[#5D5A53] dark:text-[#ABA59B] leading-relaxed">
+                Vernacular OCR, client-side PDF parsing, zero-raw-PII Firestore rules, and offline NPU workflows (KagazSetu AI, SevaLens).
+              </p>
+            </div>
+            <div>
+              <h4 className="font-medium text-[#2C2A26] dark:text-[#E8E4DA] mb-2">
+                Scientific Computing
+              </h4>
+              <p className="text-sm text-[#5D5A53] dark:text-[#ABA59B] leading-relaxed">
+                Newton-Raphson, Euler ODE, Simpson quadrature, error convergence analysis, and corporate financial modeling.
+              </p>
+            </div>
+            <div>
+              <h4 className="font-medium text-[#2C2A26] dark:text-[#E8E4DA] mb-2">
+                Systems Foundations
+              </h4>
+              <p className="text-sm text-[#5D5A53] dark:text-[#ABA59B] leading-relaxed">
+                Heap lifecycle discipline, pointer arithmetic, custom data structures, and algorithmic time-space analysis.
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
